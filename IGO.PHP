@@ -63,7 +63,7 @@ body,html{
 .login button{
   width:100%;padding:10px;
   background:#0b63b7;border:none;
-  border-radius:8px;color:white;
+  border-radius:10px;color:white;
   font-weight:bold;cursor:pointer;
 }
 .login button:hover{background:#084a84;}
